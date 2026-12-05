@@ -6,7 +6,7 @@ import { ErrorNote } from "../components/ui";
 import { useAuth } from "../context/AuthContext";
 import { useSubmit } from "../hooks";
 
-const GOOGLE_ID = '1052836489739-2u1svjm5rnqnu26tg3m3pj1ogjip5i4s.apps.googleusercontent.com'
+const GOOGLE_ID = import.meta.env.VITE_GOOGLE_CLIENT_ID as string | undefined;
 
 export default function Login() {
   const { user, login, loginWithGoogle } = useAuth();
