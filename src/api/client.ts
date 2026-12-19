@@ -1,5 +1,5 @@
 /** Thin fetch wrapper: JWT auth with automatic refresh, snake_case <-> camelCase conversion and friendly errors. */
-const BASE = ((import.meta.env.VITE_API_URL as string | undefined) ?? "/api").replace(/\/$/, "");
+const BASE = 'https://fleet-management-backend-ktnl.onrender.com/api';
 const ACCESS = "fleet.access";
 const REFRESH = "fleet.refresh";
 
